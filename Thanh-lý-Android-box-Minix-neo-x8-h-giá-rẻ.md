@@ -5,7 +5,7 @@ Với chiếc tv box này, các bạn có thể biến chiếc TV thường củ
 
 Sau đây là thông tin sản phẩm:
 
-Android tv box ****:
+Android tv box [minix neo x8-h](http://vntvbox.com/android-tv-box-minix-neo-x8h)
 Tính năng nổi bật
 
 CPU: Amlogic S802-H Quadcore
@@ -36,7 +36,7 @@ Internal Storage: 16GB eMMC (NEO X8-H) :
 Minix neo x8-h có Rom sử dụng công nghệ eMMC 16gb cho tốc độ truy xuất dữ liệu vượt trội so với công nghệ NAND Flash cung cấp một loạt các lợi ích về hiệu xuất bảo mật và độ an toàn cho dữ liệu. 
 Quá ổn đúng không các bạn.
 
-Đây là link gốc của nơi bán cho mình: Android tv box Huy Phú
+Đây là link gốc của nơi bán cho mình: [Android tv box](http://huyphu.com/android-tv-box.html) Huy Phú
 
 Giá mình muốn để lại là 1 triệu 6 nhé, fix nhẹ xăng xe cho anh em.
 
