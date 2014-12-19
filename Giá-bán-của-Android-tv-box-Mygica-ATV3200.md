@@ -1,4 +1,4 @@
-Khi mới biết đên sản phẩm Android tv box chúng ta thường băn khoăn nên mua android tv box nào tốt. Hôm nay VNTVBOX.COM xin giới thiệu đến các bạn 1 dòng tv box được đánh giá là ổn định và đem lại hiệu suất cao.
+Khi mới biết đên sản phẩm Android tv box chúng ta thường băn khoăn [nên mua android tv box nào tốt](https://androidtvboxblog.wordpress.com/). Hôm nay VNTVBOX.COM xin giới thiệu đến các bạn 1 dòng tv box được đánh giá là ổn định và đem lại hiệu suất cao.
 
 Đó là Android tv box Mygica ATV3200.
 
@@ -36,6 +36,6 @@ Có hỗ trợ ổ cứng gắn trong lên tới 3T
 Sử dụng Hệ điều Hành Android 4.2.2, cải thiện đáng kể về chất lượng chơi phim ISO Blu Ray, âm thanh DTS 5.1, 7.1
 
 
-Theo nhận xét của VNTVBOX thì đây là một chiếc Android tv box giá rẻ với những chất lượng tuyệt vời. Mọi chi tiết mua hàng xin vui lòng gọi đến số diện thoại 0935 35 88 16 hoặc truy cập website VNTVBOX.COM để chat trực tiếp với nhân viên của chúng tôi. 
+Theo nhận xét của VNTVBOX thì đây là một chiếc [Android tv box giá rẻ](http://huyphu.com/android-tv-box.html) với những chất lượng tuyệt vời. Mọi chi tiết mua hàng xin vui lòng gọi đến số diện thoại 0935 35 88 16 hoặc truy cập website VNTVBOX.COM để chat trực tiếp với nhân viên của chúng tôi. 
 
  
